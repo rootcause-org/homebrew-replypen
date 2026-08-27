@@ -1,3 +1,5 @@
+> **⚠️ ARCHIVED (2026-08-27).** `rp` / this repo is deprecated and no longer maintained. Use [`rootcause-cli`](https://github.com/rootcause-org/rootcause-cli) (`rc`) instead.
+
 # homebrew-replypen
 
 Homebrew tap for [`rp`](https://github.com/rootcause-org/replypen-cli) — the static-token scriptable
